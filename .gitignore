@@ -1,0 +1,6 @@
+*.pyc
+__pycache__/
+ids_alerts.log
+*.db
+*.csv
+

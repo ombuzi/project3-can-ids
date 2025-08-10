@@ -1,0 +1,54 @@
+{
+  "generated_at": "2025-08-10T05:36:10.758865+00:00Z",
+  "per_id": {
+    "0x100": {
+      "count": 558,
+      "mean_interval_ms": 53.841,
+      "std_interval_ms": 1.458,
+      "dlc_modes": [
+        4
+      ],
+      "byte_ranges": {
+        "0": {
+          "min": 1,
+          "max": 1
+        },
+        "1": {
+          "min": 2,
+          "max": 2
+        },
+        "2": {
+          "min": 3,
+          "max": 3
+        },
+        "3": {
+          "min": 4,
+          "max": 4
+        }
+      }
+    },
+    "0x200": {
+      "count": 195,
+      "mean_interval_ms": 153.797,
+      "std_interval_ms": 1.334,
+      "dlc_modes": [
+        3
+      ],
+      "byte_ranges": {
+        "0": {
+          "min": 10,
+          "max": 10
+        },
+        "1": {
+          "min": 11,
+          "max": 11
+        },
+        "2": {
+          "min": 12,
+          "max": 12
+        }
+      }
+    }
+  },
+  "total_duration_s": 29.989618062973022
+}
